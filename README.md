@@ -1,4 +1,4 @@
-# Kaleb Castillo's Cloud Portfolio/Blog 🚀
+# Walker Viana's Cloud Portfolio/Blog 🚀
 
 This is my Cloud Portfolio/Blog project. It's a static Astro website with a serverless AWS backend featuring dual test and production environments. Lambda handles visitor tracking, DynamoDB for state, and automated CI/CD via Terraform and GitHub Actions.
 
