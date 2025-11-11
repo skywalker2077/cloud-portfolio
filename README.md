@@ -2,7 +2,7 @@
 
 This is my Cloud Portfolio/Blog project. It's a static Astro website with a serverless AWS backend featuring dual test and production environments. Lambda handles visitor tracking, DynamoDB for state, and automated CI/CD via Terraform and GitHub Actions.
 
-Visit my site here! [Kaleb Castillo](https://kalebcastillo.com)
+Visit my site here! [Walker Viana](https://walkerviana.com.br)
 
 <img width="1882" height="1132" alt="Site Infrastructure Diagram" src="https://github.com/user-attachments/assets/22b3bae1-f0b8-49f6-8b7a-29664961a8b8" />
 
