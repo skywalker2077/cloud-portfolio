@@ -1,3 +1,6 @@
+## Disable Dependabot by providing no update rules
+version: 2
+updates: []
 version: 2
 updates:
   # Update npm dependencies in the site directory
