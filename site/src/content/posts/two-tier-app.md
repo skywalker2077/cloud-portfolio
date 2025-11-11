@@ -367,4 +367,4 @@ I intend to do that in the near future, as well as implement other DevOps method
 
 If you notice any other ways this project can be improved, please let me know! I'm actively working on learning more regarding best practices.
 
-::github{repo="kalebcastillo/azure-two-tier-app"}
+::github{repo="skywalker2077/azure-two-tier-app"}

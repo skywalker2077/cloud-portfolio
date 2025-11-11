@@ -11,7 +11,7 @@ lang: ''
 
 During July of this year, I decided to begin working through [Learn to Cloud](https://learntocloud.guide/), a popular Cloud Engineering courseware.
 
-While working on the [Phase 2 Capstone Project](https://github.com/kalebcastillo/journal-starter), I encountered certain issues with the development environment. After working around them to complete the capstone, I decided to try my hand at resolving the issues and proposing the changes to the owners of the courseware. 
+While working on the [Phase 2 Capstone Project](https://github.com/skywalker2077/journal-starter), I encountered certain issues with the development environment. After working around them to complete the capstone, I decided to try my hand at resolving the issues and proposing the changes to the owners of the courseware. 
 
 After much effort, my first Pull Request was reviewed and successfully merged into Learn to Cloud! I learned a great deal through this process and wanted to share the story.
 
@@ -113,8 +113,8 @@ As for projects, I am an absolute basketball junkie. I watch more NBA games than
 
 I want to create something fun using this. It will provide me with a great opportunity to learn how to use an existing API, reading and interpreting the documentation so that I can incorporate the API into what I'm building.
 
-I'm not sure yet which direction I will go. It will probably be focused around my favorite team, the OKC Thunder (and our recent championship 😉). If you love basketball and especially the Thunder as much as I do, perhaps follow [my GitHub](https://github.com/kalebcastillo) to catch what I work on.
+I'm not sure yet which direction I will go. It will probably be focused around my favorite team, the OKC Thunder (and our recent championship 😉). If you love basketball and especially the Thunder as much as I do, perhaps follow [my GitHub](https://github.com/skywalker2077) to catch what I work on.
 
 Thanks for reading, and go learn how to Cloud! 🚀
 
-::github{repo="kalebcastillo/journal-starter"}
+::github{repo="skywalker2077/journal-starter"}

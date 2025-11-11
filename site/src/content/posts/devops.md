@@ -95,4 +95,4 @@ As of now, the pipeline does not actually run tests on the application code, nor
 
 Thank you for reading!
 
-::github{repo="kalebcastillo/journal-app-devops"}
+::github{repo="skywalker2077/journal-app-devops"}

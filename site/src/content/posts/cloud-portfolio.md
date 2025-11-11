@@ -48,7 +48,7 @@ Once the test environment is deployed, Python tests are run for the view counter
   run: terraform apply -auto-approve -var-file="prod.tfvars"
 ```
 
-[View the workflow here](https://github.com/kalebcastillo/cloud-portfolio/blob/main/.github/workflows/deploy.yml)
+[View the workflow here](https://github.com/skywalker2077/cloud-portfolio/blob/main/.github/workflows/deploy.yml)
 
 ## GitHub CoPilot ##
 
@@ -73,7 +73,7 @@ These situations highlighted to me the importance of effective prompt engineerin
 
 Check out my deployment guide for building your own site using the same Astro template and Terraform structure.
 
-::github{repo="kalebcastillo/cloud-portfolio"}
+::github{repo="skywalker2077/cloud-portfolio"}
 
 ## Final Thoughts
 

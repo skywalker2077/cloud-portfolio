@@ -18,4 +18,4 @@ Please feel free to read through my techincal blogs and check out the repo for t
 
 Thanks for visiting!
 
-::github{repo="kalebcastillo/cloud-portfolio"}
+::github{repo="skywalker2077/cloud-portfolio"}

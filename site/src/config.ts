@@ -46,7 +46,7 @@ export const navBarConfig: NavBarConfig = {
 		LinkPreset.Resume,
 		{
 			name: "GitHub",
-			url: "https://github.com/kalebcastillo", // Internal links should not include the base path, as it is automatically added
+			url: "https://github.com/skywalker2077", // Internal links should not include the base path, as it is automatically added
 			external: true, // Show an external link icon and will open in a new tab
 		},
 		LinkPreset.Archive,
@@ -68,7 +68,7 @@ export const profileConfig: ProfileConfig = {
 		{
 			name: "GitHub",
 			icon: "fa6-brands:github",
-			url: "https://github.com/kalebcastillo",
+			url: "https://github.com/skywalker2077",
 		},
 		{
 			name: "Email",
